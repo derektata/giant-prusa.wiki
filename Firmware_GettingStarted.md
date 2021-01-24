@@ -19,6 +19,6 @@ To switch branches:
     git checkout tmc2209
 
 <div style="padding-top: 5rem">
-<div style="text-align: left"> <a href="./Home.md"> <<< Home </a> </div>
+<div style="text-align: left"> <a href="https://github.com/derektata/giant-prusa/wiki"> <<< Home </a> </div>
 <div style="text-align: right"> <a href="./VSCode_Install.md"> VS Code Installation / PlatformIO Setup >>> </a> </div>
 </div>
