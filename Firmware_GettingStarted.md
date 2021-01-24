@@ -12,11 +12,11 @@ or hit the **`Download ZIP`** button.
 
 ### Selecting branches...
 
-Once that has finished downloading, you will need to select the corresponding branch you wish to use. The **`main`** branch of this repo utilizes A4988 Stepper Motor Drivers.
+Once that has finished downloading, you will need to select the corresponding branch you wish to use. The **`main`** branch of this repo utilizes TMC2209 Stepper Motor Drivers.
 
 To switch branches:
 
-    git checkout tmc2209
+    git checkout a4988
 
 <div style="padding-top: 5rem">
 <div style="text-align: left"> <a href="https://github.com/derektata/giant-prusa/wiki"> <<< Home </a> </div>
