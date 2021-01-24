@@ -6,7 +6,7 @@
 - [Getting Started](./Build_GettingStarted.md)
 
 ### Firmware
-- [Getting Started](./Firmware_GettingStarted.md)
+- [Getting Started](https://github.com/derektata/giant-prusa/wiki/Firmware_GettingStarted)
     - [Installing VS Code & PlatformIO](./VSCode_Install.md)
 - [Building Firmware](./Firmware_Building.md)
 - [Firmware Installation](./Firmware_Installation.md)
